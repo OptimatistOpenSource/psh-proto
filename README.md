@@ -27,3 +27,4 @@ Add this code snippet in your `Cargo.toml`
 ```toml
 psh-proto = { git = "ssh://git@github.com/OptimatistOpenSource/psh-proto.git", rev = "..." }
 ```
+a
